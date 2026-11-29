@@ -1,8 +1,8 @@
 #Singly Linear Linked List
 class Node:
     def __init__(self, value):
-        self.data=value
-        self.next=None
+        self.data=value #stores the actual value.
+        self.next=None #initially, the node is not connected to another node.
 class LinkedList:
     def __init__(self):
         self.head=None
