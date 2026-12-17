@@ -19,6 +19,14 @@ class stack:
             print("Poped element: ",temp.data)  
             self.top=self.top.next
             temp=None
+        def search(self, key):
+            temp=self.top
+            while temp:
+                if temp.data==key:
+                    print("Element found")
+                    return
+                temp=temp.next
+            print("Element not found")
     def reverse(self):
         temp=self.top
         while temp:
@@ -39,6 +47,8 @@ st.push(Node(45))
 st.push(Node(78))
 st.push(Node(90))
 st.print()
+st.search(45)
+st.search(200)
 st.pop()
 st.print()
 st.reverse()
