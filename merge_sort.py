@@ -1,19 +1,22 @@
-def merge_sort(arr):
+def merge_sort(arr,count):
     if len(arr)<=1:
         return arr
+    count[0]+=1
+
     mid=len(arr)//2
     left=arr[:mid]
     right= arr[mid:]
     
-    left=merge_sort(left)
-    right=merge_sort(right)
-    return merge(left,right)
+    left=merge_sort(left,count)
+    right=merge_sort(right,count)
+    return merge(left,right,count)
 
-def merge(left,right):
+def merge(left,right,count):
     i=0
     j=0
     result=[]
     while i <len (left) and j <len(right):
+        count[1]+=1
         if left[i]<right[j]:
             result.append(left[i])
             i +=1
@@ -28,10 +31,11 @@ def merge(left,right):
         j+=1
     return result
 
+count=[0,0]
 n=int(input("Enter the length of array:"))
 arr=[]
 for k in range(n):
     s=int(input("Enter element:"))
     arr.append(s)
-arr=merge_sort(arr)
+arr=merge_sort(arr,count)
 print("Sorted array: ",arr)
