@@ -39,3 +39,5 @@ for k in range(n):
     arr.append(s)
 arr=merge_sort(arr,count)
 print("Sorted array: ",arr)
+print("No. of partitions: ",count[0])
+print("No. of partitions: ",count[1])
