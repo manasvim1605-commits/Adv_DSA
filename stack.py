@@ -19,7 +19,7 @@ class stack:
             print("Poped element: ",temp.data)  
             self.top=self.top.next
             temp=None
-        def search(self, key):
+    def search(self, key):
             temp=self.top
             while temp:
                 if temp.data==key:
